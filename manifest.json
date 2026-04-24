@@ -6,7 +6,8 @@
   "background": {
     "service_worker": "background.js"
   },
-  "permissions": ["proxy", "webNavigation", "webRequest", "webRequestBlocking"],
+  "permissions": ["proxy", "webNavigation"],
+  "host_permissions": ["chrome-extension://*/*"],
   "minimum_chrome_version": "118",
   "icons": {
     "128": "icon.png"
