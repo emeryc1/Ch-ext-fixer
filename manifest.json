@@ -1,0 +1,14 @@
+{
+  "name": "Extension Popup Proxy Fix",
+  "version": "1.0.1",
+  "description": "Fixes blank white extension popups when using VPN / proxy. Chrome 118+ bug workaround.",
+  "manifest_version": 3,
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["proxy", "webNavigation", "webRequest", "webRequestBlocking"],
+  "minimum_chrome_version": "118",
+  "icons": {
+    "128": "icon.png"
+  }
+}
